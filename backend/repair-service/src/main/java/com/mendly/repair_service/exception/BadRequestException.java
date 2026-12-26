@@ -1,7 +1,4 @@
-import com.mendly.repair.exception.ResourceNotFoundException;
-import com.mendly.repair.exception.BadRequestException;
-
-package com.mendly.repair.exception;
+package com.mendly.repair_service.exception;
 
 public class BadRequestException extends RuntimeException {
 
