@@ -9,6 +9,9 @@ import org.springframework.stereotype.Service;
 import com.mendly.auth_user_service.dto.LoginRequest;
 import com.mendly.auth_user_service.dto.LoginResponse;
 import com.mendly.auth_user_service.security.JwtService;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.server.ResponseStatusException;
+
 @Service
 public class AuthService {
 
@@ -28,7 +31,7 @@ public class AuthService {
 
         // Check whether the email is already registered
         if (userRepository.existsByEmail(request.getEmail())) {
-            throw new RuntimeException("Email is already registered");
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "Email is already registered");
         }
 
         // Create a new user
@@ -53,12 +56,12 @@ public class AuthService {
         // Find the user using their email
         User user = userRepository.findByEmail(request.getEmail())
                 .orElseThrow(() ->
-                        new RuntimeException("Invalid email or password"));
+                        new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Invalid email or password"));
 
         // Verify the submitted password against the stored hash
         if (!passwordEncoder.matches(
                 request.getPassword(), user.getPassword())) {
-            throw new RuntimeException("Invalid email or password");
+            throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Invalid email or password");
         }
 
         // Generate a JWT token
@@ -66,6 +69,7 @@ public class AuthService {
 
         // Return the token and user information
         return new LoginResponse(
+                user.getId(),
                 token,
                 user.getFullName(),
                 user.getEmail(),

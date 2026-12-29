@@ -1,4 +1,4 @@
-package com.mendly.repair.entity;
+package com.mendly.repair_service.entity;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;

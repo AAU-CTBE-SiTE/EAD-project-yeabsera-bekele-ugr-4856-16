@@ -1,7 +1,7 @@
 
-package com.mendly.repair.dto;
+package com.mendly.repair_service.dto;
 
-import com.mendly.repair.entity.RepairStatus;
+import com.mendly.repair_service.entity.RepairStatus;
 
 import java.time.LocalDateTime;
 

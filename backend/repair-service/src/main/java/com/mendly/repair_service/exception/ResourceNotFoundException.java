@@ -1,5 +1,5 @@
 
-package com.mendly.repair.exception;
+package com.mendly.repair_service.exception;
 
 public class ResourceNotFoundException extends RuntimeException {
 

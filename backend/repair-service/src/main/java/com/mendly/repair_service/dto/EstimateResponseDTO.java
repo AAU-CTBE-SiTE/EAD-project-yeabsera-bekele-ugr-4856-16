@@ -1,7 +1,7 @@
-package com.mendly.repair.dto;
+package com.mendly.repair_service.dto;
 
-import com.mendly.repair.entity.RepairEstimate;
-import com.mendly.repair.entity.EstimateDecision;
+import com.mendly.repair_service.entity.RepairEstimate;
+import com.mendly.repair_service.entity.EstimateDecision;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

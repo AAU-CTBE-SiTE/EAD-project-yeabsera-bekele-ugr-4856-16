@@ -1,12 +1,12 @@
 
-package com.mendly.repair.service;
+package com.mendly.repair_service.service;
 
-import com.mendly.repair.dto.CreateRepairRequestDTO;
-import com.mendly.repair.dto.RepairRequestResponseDTO;
-import com.mendly.repair.entity.Device;
-import com.mendly.repair.entity.RepairRequest;
-import com.mendly.repair.repository.DeviceRepository;
-import com.mendly.repair.repository.RepairRequestRepository;
+import com.mendly.repair_service.dto.CreateRepairRequestDTO;
+import com.mendly.repair_service.dto.RepairRequestResponseDTO;
+import com.mendly.repair_service.entity.Device;
+import com.mendly.repair_service.entity.RepairRequest;
+import com.mendly.repair_service.repository.DeviceRepository;
+import com.mendly.repair_service.repository.RepairRequestRepository;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

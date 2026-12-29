@@ -1,0 +1,6 @@
+.job { border: 1px solid #8886; border-radius: 8px; padding: 16px; margin: 12px 0; }
+.job button { margin: 4px 8px 4px 0; }
+.job label { display: block; }
+.timeline { display: flex; flex-wrap: wrap; gap: 4px; padding: 0; list-style: none; }
+.timeline li { border-top: 4px solid #8884; padding: 4px 8px 0; font-size: 12px; }
+.timeline li.done { border-color: #15803d; font-weight: 600; }

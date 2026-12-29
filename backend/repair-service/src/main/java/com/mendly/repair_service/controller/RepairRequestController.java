@@ -1,9 +1,9 @@
 
-package com.mendly.repair.controller;
+package com.mendly.repair_service.controller;
 
-import com.mendly.repair.dto.CreateRepairRequestDTO;
-import com.mendly.repair.dto.RepairRequestResponseDTO;
-import com.mendly.repair.service.RepairRequestService;
+import com.mendly.repair_service.dto.CreateRepairRequestDTO;
+import com.mendly.repair_service.dto.RepairRequestResponseDTO;
+import com.mendly.repair_service.service.RepairRequestService;
 
 import jakarta.validation.Valid;
 

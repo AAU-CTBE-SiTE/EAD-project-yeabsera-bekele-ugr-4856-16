@@ -1,4 +1,4 @@
-package com.mendly.repair.entity;
+package com.mendly.repair_service.entity;
 
 public enum EstimateDecision {
     PENDING,

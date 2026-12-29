@@ -30,6 +30,7 @@ public class JwtService {
                 .expiration(new Date(System.currentTimeMillis()
                         + expirationTime))
                 .signWith(key)
+                .claim("uid", user.getId())
                 .compact();
     }
 }

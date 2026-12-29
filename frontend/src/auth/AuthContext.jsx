@@ -27,9 +27,10 @@ export function AuthProvider({ children }) {
     );
 
     const currentUser = {
+      id: response.data.id,
       email: response.data.email || payload.sub,
       role: response.data.role || payload.role,
-      name: response.data.name || payload.name || "Mendly User",
+      name: response.data.fullName || payload.name || "Mendly User",
     };
 
     localStorage.setItem("token", receivedToken);
