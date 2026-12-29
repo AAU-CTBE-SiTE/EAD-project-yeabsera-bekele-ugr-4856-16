@@ -7,7 +7,7 @@ export default function Register() {
   const navigate = useNavigate();
 
   const [form, setForm] = useState({
-    name: "",
+    fullName: "",
     email: "",
     password: "",
     role: "CUSTOMER",
@@ -67,13 +67,6 @@ export default function Register() {
           minLength={8}
           required
         />
-
-        <label>Account Type</label>
-        <select name="role" value={form.role} onChange={handleChange}>
-          <option value="CUSTOMER">Customer</option>
-          <option value="TECHNICIAN">Technician</option>
-        </select>
-
         <button>Create Account</button>
 
         <p>

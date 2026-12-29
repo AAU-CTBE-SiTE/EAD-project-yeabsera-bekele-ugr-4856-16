@@ -1,4 +1,4 @@
-package com.example.repair_service;
+package com.mendly.repair_service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

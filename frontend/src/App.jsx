@@ -11,6 +11,7 @@ import TechnicianDashboard from "./pages/TechnicianDashboard";
 
 import CustomerLayout from "./layouts/CustomerLayout";
 import TechnicianLayout from "./layouts/TechnicianLayout";
+import AssistantPage from "./pages/AssistantPage";
 
 function App() {
   return (
@@ -20,6 +21,9 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
 
+            <Route element={<ProtectedRoute allowedRoles={["CUSTOMER", "TECHNICIAN"]} />}>
+              <Route path="/assistant" element={<AssistantPage />} />
+            </Route>
           <Route element={<ProtectedRoute allowedRoles={["CUSTOMER"]} />}>
             <Route element={<CustomerLayout />}>
               <Route path="/customer" element={<CustomerDashboard />} />

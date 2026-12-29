@@ -1,0 +1,17 @@
+.ai { display: grid; grid-template-columns: 180px 1fr 260px; min-height: 100vh; text-align: left; }
+.ai nav { background: #172554; color: #fff; padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+.ai nav a { color: #fff; }
+.ai nav small { margin-top: auto; }
+.ai main, .ai aside { padding: 16px; min-width: 0; }
+.ai aside { border-left: 1px solid #8884; font-size: 13px; overflow-wrap: anywhere; }
+.pill { border: 1px solid #16a34a; border-radius: 99px; padding: 2px 10px; font-size: 12px; }
+.bubble, .call { border: 1px solid #8884; border-radius: 8px; padding: 10px; margin: 10px 0; white-space: pre-wrap; }
+.bubble.me { background: #1d4ed8; color: #fff; margin-left: 30%; }
+.bubble.error { border-color: #dc2626; }
+.scroll { overflow-x: auto; white-space: normal; }
+.scroll table { width: 100%; border-collapse: collapse; }
+.scroll td, .scroll th { padding: 6px; border-bottom: 1px solid #8884; }
+.ai button { margin: 3px; }
+.ai form { display: flex; gap: 6px; }
+.ai form input { flex: 1; }
+@media (max-width: 800px) { .ai { grid-template-columns: 1fr; } }

@@ -1,13 +1,16 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import api from "../api/api";
+import api from "../api/repairs";
+import { useAuth } from "../auth/AuthContext";
 
 export default function RepairRequest() {
   const navigate = useNavigate();
+  const { user } = useAuth();
 
   const [form, setForm] = useState({
-    deviceType: "PHONE",
-    deviceModel: "",
+    category: "PHONE",
+    brand: "",
+    model: "",
     problemDescription: "",
   });
 
@@ -27,7 +30,7 @@ export default function RepairRequest() {
     setError("");
 
     try {
-      await api.post("/api/repairs", form);
+      await api.post("/api/repairs", { ...form, customerId: user.id });
       navigate("/customer");
     } catch (err) {
       setError(
@@ -49,8 +52,8 @@ export default function RepairRequest() {
       <form onSubmit={handleSubmit}>
         <label>Device Type</label>
         <select
-          name="deviceType"
-          value={form.deviceType}
+          name="category"
+          value={form.category}
           onChange={handleChange}
         >
           <option value="PHONE">Phone</option>
@@ -59,11 +62,14 @@ export default function RepairRequest() {
           <option value="OTHER">Other Electronics</option>
         </select>
 
+        <label>Brand</label>
+        <input name="brand" value={form.brand} onChange={handleChange} required />
+
         <label>Device Model</label>
         <input
-          name="deviceModel"
+          name="model"
           placeholder="e.g. Samsung Galaxy S23"
-          value={form.deviceModel}
+          value={form.model}
           onChange={handleChange}
           required
         />

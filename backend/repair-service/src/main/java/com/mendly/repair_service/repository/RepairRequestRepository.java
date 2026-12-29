@@ -1,7 +1,7 @@
 
-package com.mendly.repair.repository;
+package com.mendly.repair_service.repository;
 
-import com.mendly.repair.entity.RepairRequest;
+import com.mendly.repair_service.entity.RepairRequest;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

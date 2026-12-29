@@ -1,10 +1,9 @@
-package com.mendly.repair.dto;
+package com.mendly.repair_service.dto;
 
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
-
 import java.math.BigDecimal;
 
 public class CreateEstimateDTO {
@@ -20,27 +19,12 @@ public class CreateEstimateDTO {
     @Positive(message = "Estimated days must be positive")
     private Integer estimatedDays;
 
-    public BigDecimal getEstimatedCost() {
-        return estimatedCost;
-    }
+    public BigDecimal getEstimatedCost() { return estimatedCost; }
+    public void setEstimatedCost(BigDecimal estimatedCost) { this.estimatedCost = estimatedCost; }
 
-    public void setEstimatedCost(BigDecimal estimatedCost) {
-        this.estimatedCost = estimatedCost;
-    }
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
 
-    public String getDescription() {
-        return description;
-    }
-
-    public void setDescription(String description) {
-        this.description = description;
-    }
-
-    public Integer getEstimatedDays() {
-        return estimatedDays;
-    }
-
-    public void setEstimatedDays(Integer estimatedDays) {
-        this.estimatedDays = estimatedDays;
-    }
+    public Integer getEstimatedDays() { return estimatedDays; }
+    public void setEstimatedDays(Integer estimatedDays) { this.estimatedDays = estimatedDays; }
 }
